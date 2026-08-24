@@ -1,0 +1,31 @@
+{
+  "category": "Coffee & Tea Accessories",
+  "mood": "warm",
+  "palette": {
+    "name": "Coffee Bean",
+    "tokens": {
+      "--paper": "#FAF6F1",
+      "--ink": "#2C1810",
+      "--primary": "#6F4E37",
+      "--accent": "#C4A77D",
+      "--lavender": "#F5E6D3",
+      "--peach": "#E8D5B7",
+      "--chartreuse": "#D4A574",
+      "--surface": "#FFFFFF",
+      "--surface-elevated": "#FAF6F1",
+      "--border": "#E8D5B7",
+      "--glow": "rgba(111,78,55,0.12)",
+      "--glow-strong": "rgba(111,78,55,0.25)"
+    }
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Manrope",
+    "axes": "wght"
+  },
+  "layout": "editorial-scroll",
+  "navMode": "top-bar",
+  "cardStyle": "glass",
+  "spacing": "airy"
+}
+

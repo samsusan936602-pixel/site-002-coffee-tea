@@ -1,0 +1,4712 @@
+{
+  "site": {
+    "slug": "unknown",
+    "defaultCurrency": "USD"
+  },
+  "products": [
+    {
+      "id": "harney-sons-digital-gift-card",
+      "slug": "harney-sons-digital-gift-card",
+      "sku": "harney-sons-digital-gift-card",
+      "title": "Harney & Sons Digital Gift Card",
+      "description": "Harney & Sons Digital Gift Card",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/harney-sons-digital-gift-card/main.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "2500",
+        "Image Height": "2500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "$25",
+            "$50",
+            "$75",
+            "$100",
+            "$125",
+            "$150",
+            "$175",
+            "$200",
+            "$250",
+            "$450"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "harney-sons-digital-gift-card-v1",
+          "sku": "DGCard-1",
+          "title": "$25",
+          "options": {
+            "Variant": "$25"
+          },
+          "price": 25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v2",
+          "sku": "DGCard-2",
+          "title": "$50",
+          "options": {
+            "Variant": "$50"
+          },
+          "price": 50,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v3",
+          "sku": "DGCard-3",
+          "title": "$75",
+          "options": {
+            "Variant": "$75"
+          },
+          "price": 75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v4",
+          "sku": "DGCard-4",
+          "title": "$100",
+          "options": {
+            "Variant": "$100"
+          },
+          "price": 100,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v5",
+          "sku": "DGCard-5",
+          "title": "$125",
+          "options": {
+            "Variant": "$125"
+          },
+          "price": 125,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v6",
+          "sku": "DGCard-6",
+          "title": "$150",
+          "options": {
+            "Variant": "$150"
+          },
+          "price": 150,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v7",
+          "sku": "DGCard-7",
+          "title": "$175",
+          "options": {
+            "Variant": "$175"
+          },
+          "price": 175,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v8",
+          "sku": "DGCard-8",
+          "title": "$200",
+          "options": {
+            "Variant": "$200"
+          },
+          "price": 200,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v9",
+          "sku": "DGCard-9",
+          "title": "$250",
+          "options": {
+            "Variant": "$250"
+          },
+          "price": 250,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        },
+        {
+          "id": "harney-sons-digital-gift-card-v10",
+          "sku": "DGCard-10",
+          "title": "$450",
+          "options": {
+            "Variant": "$450"
+          },
+          "price": 450,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/39c19237913249f5be1ee418cb9cadd3.png?v=1762276565",
+            "width": 2500,
+            "height": 2500,
+            "size": 174730,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7328760660790473,
+            "blurScore": 287,
+            "aspectRatio": 1,
+            "imageHash": "36fea32b77593b417be018897ab5ce48",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.031Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "hot-cinnamon-spice",
+      "slug": "hot-cinnamon-spice",
+      "sku": "hot-cinnamon-spice",
+      "title": "Hot Cinnamon Spice",
+      "description": "Hot Cinnamon Spice",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/hot-cinnamon-spice/main.webp",
+        "/images/products/hot-cinnamon-spice/gallery-1.webp",
+        "/images/products/hot-cinnamon-spice/gallery-2.webp",
+        "/images/products/hot-cinnamon-spice/gallery-3.webp",
+        "/images/products/hot-cinnamon-spice/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Sachets / Tin of 30 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Tagalong Tin",
+            "Sachets / Hot Cinnamon Spice Tea Gift",
+            "Sachets / Bag of 25 Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 7 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample",
+            "Tea Pods / Tin of 16 Tea Pods"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "hot-cinnamon-spice-v1",
+          "sku": "C0010",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v2",
+          "sku": "50666",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v3",
+          "sku": "35417",
+          "title": "Sachets / Tin of 30 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 30 Sachets"
+          },
+          "price": 12.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v4",
+          "sku": "35555",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 9.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v5",
+          "sku": "35001",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 9.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v6",
+          "sku": "72708",
+          "title": "Sachets / Tagalong Tin",
+          "options": {
+            "Variant": "Sachets / Tagalong Tin"
+          },
+          "price": 6.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v7",
+          "sku": "80295",
+          "title": "Sachets / Hot Cinnamon Spice Tea Gift",
+          "options": {
+            "Variant": "Sachets / Hot Cinnamon Spice Tea Gift"
+          },
+          "price": 42.95,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v8",
+          "sku": "C0095",
+          "title": "Sachets / Bag of 25 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 25 Sachets"
+          },
+          "price": 10.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v9",
+          "sku": "10110",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v10",
+          "sku": "30060",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v11",
+          "sku": "41643",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 26.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v12",
+          "sku": "48009",
+          "title": "Loose / 7 oz. Tin",
+          "options": {
+            "Variant": "Loose / 7 oz. Tin"
+          },
+          "price": 17,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v13",
+          "sku": "44233",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 9.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v14",
+          "sku": "49008-067",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-v15",
+          "sku": "PD0001",
+          "title": "Tea Pods / Tin of 16 Tea Pods",
+          "options": {
+            "Variant": "Tea Pods / Tin of 16 Tea Pods"
+          },
+          "price": 15,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/file_tmp_WYGyMVZEVaNBS2Ig.jpg?v=1762200389",
+            "width": 1110,
+            "height": 1272,
+            "size": 370355,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.483768241407111,
+            "blurScore": 496,
+            "aspectRatio": 0.87,
+            "imageHash": "edda1c183804ffbe02582ab327a6c2d3",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.032Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "paris",
+      "slug": "paris",
+      "sku": "paris",
+      "title": "Paris",
+      "description": "Paris",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/paris/main.webp",
+        "/images/products/paris/gallery-1.webp",
+        "/images/products/paris/gallery-2.webp",
+        "/images/products/paris/gallery-3.webp",
+        "/images/products/paris/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Sachets / Paris Tea Gift",
+            "Sachets / Everyday Earl Grey Gift",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 7 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample",
+            "Iced Tea Pouches / Box of 50 Pouches"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "paris-v1",
+          "sku": "35009",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 9.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v2",
+          "sku": "C0011",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v3",
+          "sku": "35554",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 9.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v4",
+          "sku": "50668",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v5",
+          "sku": "80461",
+          "title": "Sachets / Paris Tea Gift",
+          "options": {
+            "Variant": "Sachets / Paris Tea Gift"
+          },
+          "price": 61.95,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v6",
+          "sku": "G0075",
+          "title": "Sachets / Everyday Earl Grey Gift",
+          "options": {
+            "Variant": "Sachets / Everyday Earl Grey Gift"
+          },
+          "price": 39.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v7",
+          "sku": "10129",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v8",
+          "sku": "T0002",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v9",
+          "sku": "41771",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 26.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v10",
+          "sku": "48252",
+          "title": "Loose / 7 oz. Tin",
+          "options": {
+            "Variant": "Loose / 7 oz. Tin"
+          },
+          "price": 13.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v11",
+          "sku": "44350",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v12",
+          "sku": "49008-109",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-v13",
+          "sku": "20054",
+          "title": "Iced Tea Pouches / Box of 50 Pouches",
+          "options": {
+            "Variant": "Iced Tea Pouches / Box of 50 Pouches"
+          },
+          "price": 52,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Paris.jpg?v=1762200399",
+            "width": 1110,
+            "height": 1272,
+            "size": 294572,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4864977376152577,
+            "blurScore": 231,
+            "aspectRatio": 0.87,
+            "imageHash": "1d5e190bbb5e16173a93f237ad0368cb",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.032Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "earl-grey-supreme",
+      "slug": "earl-grey-supreme",
+      "sku": "earl-grey-supreme",
+      "title": "Earl Grey Supreme",
+      "description": "Earl Grey Supreme",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/earl-grey-supreme/main.webp",
+        "/images/products/earl-grey-supreme/gallery-1.webp",
+        "/images/products/earl-grey-supreme/gallery-2.webp",
+        "/images/products/earl-grey-supreme/gallery-3.webp",
+        "/images/products/earl-grey-supreme/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Sachets / Earl Grey Gift",
+            "Sachets / Everyday Earl Grey Gift",
+            "Loose / 1 lb. Bag",
+            "Loose / 7 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "earl-grey-supreme-v1",
+          "sku": "35007",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 9.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v2",
+          "sku": "50506",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v3",
+          "sku": "35553",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 9.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v4",
+          "sku": "50669",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v5",
+          "sku": "80318",
+          "title": "Sachets / Earl Grey Gift",
+          "options": {
+            "Variant": "Sachets / Earl Grey Gift"
+          },
+          "price": 47.95,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v6",
+          "sku": "G0075",
+          "title": "Sachets / Everyday Earl Grey Gift",
+          "options": {
+            "Variant": "Sachets / Everyday Earl Grey Gift"
+          },
+          "price": 39.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v7",
+          "sku": "41622",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 26.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v8",
+          "sku": "48032",
+          "title": "Loose / 7 oz. Tin",
+          "options": {
+            "Variant": "Loose / 7 oz. Tin"
+          },
+          "price": 13.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v9",
+          "sku": "44002",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        },
+        {
+          "id": "earl-grey-supreme-v10",
+          "sku": "49008-037",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Earl_Grey_Supreme.jpg?v=1773171452",
+            "width": 1110,
+            "height": 1272,
+            "size": 316595,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.4807757926015723,
+            "blurScore": 350,
+            "aspectRatio": 0.87,
+            "imageHash": "0f7bddced18be3f437653526591d6937",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.032Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "english-breakfast",
+      "slug": "english-breakfast",
+      "sku": "english-breakfast",
+      "title": "English Breakfast",
+      "description": "English Breakfast",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/english-breakfast/main.webp",
+        "/images/products/english-breakfast/gallery-1.webp",
+        "/images/products/english-breakfast/gallery-2.webp",
+        "/images/products/english-breakfast/gallery-3.webp",
+        "/images/products/english-breakfast/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample",
+            "Tea Pods / Tin of 16 Tea Pods"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "english-breakfast-v1",
+          "sku": "35005",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 12.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v2",
+          "sku": "50501",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v3",
+          "sku": "50673",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v4",
+          "sku": "10116",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v5",
+          "sku": "30010",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v6",
+          "sku": "41625",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 32,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v7",
+          "sku": "48000",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 18,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v8",
+          "sku": "44011",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v9",
+          "sku": "49008-009",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        },
+        {
+          "id": "english-breakfast-v10",
+          "sku": "PD0002",
+          "title": "Tea Pods / Tin of 16 Tea Pods",
+          "options": {
+            "Variant": "Tea Pods / Tin of 16 Tea Pods"
+          },
+          "price": 20,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_English_Breakfast_8ddb40a0-0d75-4717-b313-55884d439d24.jpg?v=1773680859",
+            "width": 1110,
+            "height": 1272,
+            "size": 287292,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49873802094244085,
+            "blurScore": 209,
+            "aspectRatio": 0.87,
+            "imageHash": "ddfe1e4bfd9dd6baad3b28e24ac48538",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.033Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "victorian-london-fog",
+      "slug": "victorian-london-fog",
+      "sku": "victorian-london-fog",
+      "title": "Victorian London Fog",
+      "description": "Victorian London Fog",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/victorian-london-fog/main.webp",
+        "/images/products/victorian-london-fog/gallery-1.webp",
+        "/images/products/victorian-london-fog/gallery-2.webp",
+        "/images/products/victorian-london-fog/gallery-3.webp",
+        "/images/products/victorian-london-fog/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 30 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Loose / 1 lb. Bag",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "victorian-london-fog-v1",
+          "sku": "35436-1",
+          "title": "Sachets / Tin of 30 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 30 Sachets"
+          },
+          "price": 12.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        },
+        {
+          "id": "victorian-london-fog-v2",
+          "sku": "51001",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        },
+        {
+          "id": "victorian-london-fog-v3",
+          "sku": "50671",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        },
+        {
+          "id": "victorian-london-fog-v4",
+          "sku": "41568",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 27,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        },
+        {
+          "id": "victorian-london-fog-v5",
+          "sku": "41567",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        },
+        {
+          "id": "victorian-london-fog-v6",
+          "sku": "49008-314",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Victorian_London_Fog_3185b08d-fdb0-4274-b558-3f68d0c82557.jpg?v=1773684458",
+            "width": 1110,
+            "height": 1272,
+            "size": 314657,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.45229914441937863,
+            "blurScore": 265,
+            "aspectRatio": 0.87,
+            "imageHash": "9a36d3b776765c89d26aea58e69e3791",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.033Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "hot-cinnamon-spice-bag-of-50-sachets",
+      "slug": "hot-cinnamon-spice-bag-of-50-sachets",
+      "sku": "hot-cinnamon-spice-bag-of-50-sachets",
+      "title": "Hot Cinnamon Spice, Bag of 50 Sachets",
+      "description": "Hot Cinnamon Spice, Bag of 50 Sachets",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/hot-cinnamon-spice-bag-of-50-sachets/main.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "hot-cinnamon-spice-bag-of-50-sachets-v1",
+          "sku": "C0010",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Bundle_Hot_Cinnamon_Spice_Tea_Sachet_Trio_50666.jpg?v=1764973185",
+            "width": 1110,
+            "height": 1272,
+            "size": 222512,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8267703376539942,
+            "blurScore": 113,
+            "aspectRatio": 0.87,
+            "imageHash": "9c92ed34d174141fb2e4285421e07a11",
+            "passed": true
+          }
+        },
+        {
+          "id": "hot-cinnamon-spice-bag-of-50-sachets-v2",
+          "sku": "50666",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Bundle_Hot_Cinnamon_Spice_Tea_Sachet_Trio_50666.jpg?v=1764973185",
+            "width": 1110,
+            "height": 1272,
+            "size": 222512,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8267703376539942,
+            "blurScore": 113,
+            "aspectRatio": 0.87,
+            "imageHash": "9c92ed34d174141fb2e4285421e07a11",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.033Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "decaf-hot-cinnamon",
+      "slug": "decaf-hot-cinnamon",
+      "sku": "decaf-hot-cinnamon",
+      "title": "Decaf Hot Cinnamon",
+      "description": "Decaf Hot Cinnamon",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/decaf-hot-cinnamon/main.webp",
+        "/images/products/decaf-hot-cinnamon/gallery-1.webp",
+        "/images/products/decaf-hot-cinnamon/gallery-2.webp",
+        "/images/products/decaf-hot-cinnamon/gallery-3.webp",
+        "/images/products/decaf-hot-cinnamon/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Sachets / Tin of 30 Sachets",
+            "Sachets / Hot Cinnamon Spice Tea Gift",
+            "Loose / 1 lb. Bag",
+            "Loose / 3 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "decaf-hot-cinnamon-v1",
+          "sku": "30628",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 9.45,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v2",
+          "sku": "50556",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v3",
+          "sku": "50675",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v4",
+          "sku": "35480",
+          "title": "Sachets / Tin of 30 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 30 Sachets"
+          },
+          "price": 12.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v5",
+          "sku": "80295",
+          "title": "Sachets / Hot Cinnamon Spice Tea Gift",
+          "options": {
+            "Variant": "Sachets / Hot Cinnamon Spice Tea Gift"
+          },
+          "price": 42.95,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v6",
+          "sku": "41896",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 23.93,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v7",
+          "sku": "44489",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 9.08,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-hot-cinnamon-v8",
+          "sku": "49008-144",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Decaf_Hot_Cinnamon_Spice.jpg?v=1762199483",
+            "width": 1110,
+            "height": 1272,
+            "size": 419457,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6042528957957806,
+            "blurScore": 1001,
+            "aspectRatio": 0.87,
+            "imageHash": "4d07bcd635f10ba20168739499da11c2",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.034Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "irish-breakfast",
+      "slug": "irish-breakfast",
+      "sku": "irish-breakfast",
+      "title": "Irish Breakfast",
+      "description": "Irish Breakfast",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/irish-breakfast/main.webp",
+        "/images/products/irish-breakfast/gallery-1.webp",
+        "/images/products/irish-breakfast/gallery-2.webp",
+        "/images/products/irish-breakfast/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample",
+            "Sachets / Bag of 50 Sachets",
+            "Teabags / Box of 50 Wrapped Teabags"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "irish-breakfast-v1",
+          "sku": "41646",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 32,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        },
+        {
+          "id": "irish-breakfast-v2",
+          "sku": "48011",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 18,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        },
+        {
+          "id": "irish-breakfast-v3",
+          "sku": "44007",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        },
+        {
+          "id": "irish-breakfast-v4",
+          "sku": "49008-045",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        },
+        {
+          "id": "irish-breakfast-v5",
+          "sku": "51035",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        },
+        {
+          "id": "irish-breakfast-v6",
+          "sku": "10126",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Loose_Pound_Bags_16OZ_Irish_Breakfast_32-0026_41646.jpg?v=1753823034",
+            "width": 1110,
+            "height": 1272,
+            "size": 169394,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7226098717872445,
+            "blurScore": 546,
+            "aspectRatio": 0.87,
+            "imageHash": "c0ec8b1efaad037b5e89d3ec9196f550",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.034Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "japanese-sencha",
+      "slug": "japanese-sencha",
+      "sku": "japanese-sencha",
+      "title": "Japanese Sencha",
+      "description": "Japanese Sencha",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/japanese-sencha/main.webp",
+        "/images/products/japanese-sencha/gallery-1.webp",
+        "/images/products/japanese-sencha/gallery-2.webp",
+        "/images/products/japanese-sencha/gallery-3.webp",
+        "/images/products/japanese-sencha/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "japanese-sencha-v1",
+          "sku": "35475",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 14.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v2",
+          "sku": "50518",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v3",
+          "sku": "35557",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v4",
+          "sku": "10121",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v5",
+          "sku": "30093",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v6",
+          "sku": "41678",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 48,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v7",
+          "sku": "48048",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 27,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v8",
+          "sku": "44273",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 15,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        },
+        {
+          "id": "japanese-sencha-v9",
+          "sku": "49008-040",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Japanese_Sencha.jpg?v=1762200390",
+            "width": 1110,
+            "height": 1272,
+            "size": 334879,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5626109122140219,
+            "blurScore": 637,
+            "aspectRatio": 0.87,
+            "imageHash": "f4439fa76dc33bdcfff5812bbafa97fd",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.034Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "scottish-morn",
+      "slug": "scottish-morn",
+      "sku": "scottish-morn",
+      "title": "Scottish Morn",
+      "description": "Scottish Morn",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/scottish-morn/main.webp",
+        "/images/products/scottish-morn/gallery-1.webp",
+        "/images/products/scottish-morn/gallery-2.webp",
+        "/images/products/scottish-morn/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Loose / 1 lb. Bag",
+            "Loose / 4 oz. Tin",
+            "Loose / Scottish Gift",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "scottish-morn-v1",
+          "sku": "50612",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/Scottish_Morn_Mood.jpg?v=1758312511",
+            "width": 1110,
+            "height": 1272,
+            "size": 134096,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6586096227311248,
+            "blurScore": 220,
+            "aspectRatio": 0.87,
+            "imageHash": "ff7b34bf0abae20559439b0ea8a1b82c",
+            "passed": true
+          }
+        },
+        {
+          "id": "scottish-morn-v2",
+          "sku": "41980",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 34,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/Scottish_Morn_Mood.jpg?v=1758312511",
+            "width": 1110,
+            "height": 1272,
+            "size": 134096,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6586096227311248,
+            "blurScore": 220,
+            "aspectRatio": 0.87,
+            "imageHash": "ff7b34bf0abae20559439b0ea8a1b82c",
+            "passed": true
+          }
+        },
+        {
+          "id": "scottish-morn-v3",
+          "sku": "44571",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 14,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/Scottish_Morn_Mood.jpg?v=1758312511",
+            "width": 1110,
+            "height": 1272,
+            "size": 134096,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6586096227311248,
+            "blurScore": 220,
+            "aspectRatio": 0.87,
+            "imageHash": "ff7b34bf0abae20559439b0ea8a1b82c",
+            "passed": true
+          }
+        },
+        {
+          "id": "scottish-morn-v4",
+          "sku": "80359",
+          "title": "Loose / Scottish Gift",
+          "options": {
+            "Variant": "Loose / Scottish Gift"
+          },
+          "price": 44.95,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/Scottish_Morn_Mood.jpg?v=1758312511",
+            "width": 1110,
+            "height": 1272,
+            "size": 134096,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6586096227311248,
+            "blurScore": 220,
+            "aspectRatio": 0.87,
+            "imageHash": "ff7b34bf0abae20559439b0ea8a1b82c",
+            "passed": true
+          }
+        },
+        {
+          "id": "scottish-morn-v5",
+          "sku": "49008-209",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/Scottish_Morn_Mood.jpg?v=1758312511",
+            "width": 1110,
+            "height": 1272,
+            "size": 134096,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6586096227311248,
+            "blurScore": 220,
+            "aspectRatio": 0.87,
+            "imageHash": "ff7b34bf0abae20559439b0ea8a1b82c",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.034Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "dragon-pearl-jasmine",
+      "slug": "dragon-pearl-jasmine",
+      "sku": "dragon-pearl-jasmine",
+      "title": "Dragon Pearl Jasmine",
+      "description": "Dragon Pearl Jasmine",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/dragon-pearl-jasmine/main.webp",
+        "/images/products/dragon-pearl-jasmine/gallery-1.webp",
+        "/images/products/dragon-pearl-jasmine/gallery-2.webp",
+        "/images/products/dragon-pearl-jasmine/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Sachets / 3 Bags of 50 Sachets",
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 4 oz. Tin"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "dragon-pearl-jasmine-v1",
+          "sku": "35006",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 13.13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v2",
+          "sku": "50538",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 31.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v3",
+          "sku": "35560",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 12.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v4",
+          "sku": "50672",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 85.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v5",
+          "sku": "41620",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 68.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v6",
+          "sku": "48031",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 36.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        },
+        {
+          "id": "dragon-pearl-jasmine-v7",
+          "sku": "44215",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 28,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Dragon_Pearl_Jasmine.jpg?v=1773680870",
+            "width": 1110,
+            "height": 1272,
+            "size": 363263,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.664876326197593,
+            "blurScore": 680,
+            "aspectRatio": 0.87,
+            "imageHash": "a934398b9fe3e80484d152b8d7d38a01",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "decaf-vanilla-comoro",
+      "slug": "decaf-vanilla-comoro",
+      "sku": "decaf-vanilla-comoro",
+      "title": "Decaf Vanilla Comoro",
+      "description": "Decaf Vanilla Comoro",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/decaf-vanilla-comoro/main.webp",
+        "/images/products/decaf-vanilla-comoro/gallery-1.webp",
+        "/images/products/decaf-vanilla-comoro/gallery-2.webp",
+        "/images/products/decaf-vanilla-comoro/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Tagalong Tin",
+            "Sachets / Creamy Chai Gift",
+            "Loose / 1 lb. Bag",
+            "Loose / 3 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "decaf-vanilla-comoro-v1",
+          "sku": "30614",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 7.09,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v2",
+          "sku": "50553",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v3",
+          "sku": "72723",
+          "title": "Sachets / Tagalong Tin",
+          "options": {
+            "Variant": "Sachets / Tagalong Tin"
+          },
+          "price": 6.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v4",
+          "sku": "G0076",
+          "title": "Sachets / Creamy Chai Gift",
+          "options": {
+            "Variant": "Sachets / Creamy Chai Gift"
+          },
+          "price": 39.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v5",
+          "sku": "41815",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 25.58,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v6",
+          "sku": "44673",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 12.65,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-vanilla-comoro-v7",
+          "sku": "49008-140",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/Cup_Shots_Vanilla_Comoro.jpg?v=1762199466",
+            "width": 1110,
+            "height": 1272,
+            "size": 348360,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47335140199549103,
+            "blurScore": 421,
+            "aspectRatio": 0.87,
+            "imageHash": "77567cd7ed46a2f649d0bb077ed64334",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "paris-bag-of-50-sachets",
+      "slug": "paris-bag-of-50-sachets",
+      "sku": "paris-bag-of-50-sachets",
+      "title": "Paris, Bag of 50 Sachets",
+      "description": "Paris, Bag of 50 Sachets",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/paris-bag-of-50-sachets/main.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / 3 Bags of 50 Sachets"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "paris-bag-of-50-sachets-v1",
+          "sku": "C0011",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Bundle_Paris_Tea_Sachet_Trio_50668_f979772e-4041-4a7d-8e89-1a3f91953977.jpg?v=1764972855",
+            "width": 1110,
+            "height": 1272,
+            "size": 450927,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7590795511881433,
+            "blurScore": 1151,
+            "aspectRatio": 0.87,
+            "imageHash": "45b28233fb47985a37a5d8347f3a8859",
+            "passed": true
+          }
+        },
+        {
+          "id": "paris-bag-of-50-sachets-v2",
+          "sku": "50668",
+          "title": "Sachets / 3 Bags of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / 3 Bags of 50 Sachets"
+          },
+          "price": 53.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2025_Bundle_Paris_Tea_Sachet_Trio_50668_f979772e-4041-4a7d-8e89-1a3f91953977.jpg?v=1764972855",
+            "width": 1110,
+            "height": 1272,
+            "size": 450927,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7590795511881433,
+            "blurScore": 1151,
+            "aspectRatio": 0.87,
+            "imageHash": "45b28233fb47985a37a5d8347f3a8859",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "chamomile",
+      "slug": "chamomile",
+      "sku": "chamomile",
+      "title": "Chamomile",
+      "description": "Chamomile",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/chamomile/main.webp",
+        "/images/products/chamomile/gallery-1.webp",
+        "/images/products/chamomile/gallery-2.webp",
+        "/images/products/chamomile/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 18 Individually Wrapped Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 3 oz. Tin",
+            "Loose / 1.5 oz. Tin",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "chamomile-v1",
+          "sku": "35004",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 12.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v2",
+          "sku": "50522",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v3",
+          "sku": "35578",
+          "title": "Sachets / Box of 18 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 18 Individually Wrapped Sachets"
+          },
+          "price": 12.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v4",
+          "sku": "10120",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v5",
+          "sku": "30080",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v6",
+          "sku": "41612",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 31,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v7",
+          "sku": "48018",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 17,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v8",
+          "sku": "44009",
+          "title": "Loose / 1.5 oz. Tin",
+          "options": {
+            "Variant": "Loose / 1.5 oz. Tin"
+          },
+          "price": 6.6,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        },
+        {
+          "id": "chamomile-v9",
+          "sku": "49008-052",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2023_Cup_Shots_Chamomile_1ed10459-18d1-413c-96c5-db73e1f78804.jpg?v=1762200400",
+            "width": 1110,
+            "height": 1272,
+            "size": 346846,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6294064918638574,
+            "blurScore": 409,
+            "aspectRatio": 0.87,
+            "imageHash": "bad495f15e3f37427563b80289b24252",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "chai",
+      "slug": "chai",
+      "sku": "chai",
+      "title": "Chai",
+      "description": "Chai",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/chai/main.webp",
+        "/images/products/chai/gallery-1.webp",
+        "/images/products/chai/gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Tin of 20 Sachets",
+            "Sachets / Creamy Chai Gift",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 4 oz. Tin",
+            "Loose / Sample",
+            "Sachets & Loose / Chai Lover's Gift"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "chai-v1",
+          "sku": "50580",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v2",
+          "sku": "C0043",
+          "title": "Sachets / Tin of 20 Sachets",
+          "options": {
+            "Variant": "Sachets / Tin of 20 Sachets"
+          },
+          "price": 9.38,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v3",
+          "sku": "G0076",
+          "title": "Sachets / Creamy Chai Gift",
+          "options": {
+            "Variant": "Sachets / Creamy Chai Gift"
+          },
+          "price": 39.5,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v4",
+          "sku": "30032",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 6.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v5",
+          "sku": "41737",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 26.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v6",
+          "sku": "48104",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 18,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v7",
+          "sku": "44028",
+          "title": "Loose / 4 oz. Tin",
+          "options": {
+            "Variant": "Loose / 4 oz. Tin"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v8",
+          "sku": "49008-239",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        },
+        {
+          "id": "chai-v9",
+          "sku": "G0072",
+          "title": "Sachets & Loose / Chai Lover's Gift",
+          "options": {
+            "Variant": "Sachets & Loose / Chai Lover's Gift"
+          },
+          "price": 39,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_50_Count_Sachet_Bag_Chai_50580_744268e1-1e47-4114-8dff-f7992e85df5a.jpg?v=1724705556",
+            "width": 1110,
+            "height": 1272,
+            "size": 160051,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.7305996369196416,
+            "blurScore": 524,
+            "aspectRatio": 0.87,
+            "imageHash": "4685053f9124638e9a41b754ec0b6503",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "decaf-earl-grey",
+      "slug": "decaf-earl-grey",
+      "sku": "decaf-earl-grey",
+      "title": "Decaf Earl Grey",
+      "description": "Decaf Earl Grey",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/decaf-earl-grey/main.webp",
+        "/images/products/decaf-earl-grey/gallery-1.webp",
+        "/images/products/decaf-earl-grey/gallery-2.webp",
+        "/images/products/decaf-earl-grey/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 7 oz. Tin",
+            "Loose / 3 oz. Tin"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "decaf-earl-grey-v1",
+          "sku": "50525",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 14.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaf_Earl_Grey.jpg?v=1762199434",
+            "width": 1110,
+            "height": 1272,
+            "size": 339873,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.492794825101677,
+            "blurScore": 430,
+            "aspectRatio": 0.87,
+            "imageHash": "7ae7415cefd3420642aba50c06e5544a",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-earl-grey-v2",
+          "sku": "10111",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 9.74,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaf_Earl_Grey.jpg?v=1762199434",
+            "width": 1110,
+            "height": 1272,
+            "size": 339873,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.492794825101677,
+            "blurScore": 430,
+            "aspectRatio": 0.87,
+            "imageHash": "7ae7415cefd3420642aba50c06e5544a",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-earl-grey-v3",
+          "sku": "41618",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 23.93,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaf_Earl_Grey.jpg?v=1762199434",
+            "width": 1110,
+            "height": 1272,
+            "size": 339873,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.492794825101677,
+            "blurScore": 430,
+            "aspectRatio": 0.87,
+            "imageHash": "7ae7415cefd3420642aba50c06e5544a",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-earl-grey-v4",
+          "sku": "48010",
+          "title": "Loose / 7 oz. Tin",
+          "options": {
+            "Variant": "Loose / 7 oz. Tin"
+          },
+          "price": 14.25,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaf_Earl_Grey.jpg?v=1762199434",
+            "width": 1110,
+            "height": 1272,
+            "size": 339873,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.492794825101677,
+            "blurScore": 430,
+            "aspectRatio": 0.87,
+            "imageHash": "7ae7415cefd3420642aba50c06e5544a",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-earl-grey-v5",
+          "sku": "44213",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 11,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaf_Earl_Grey.jpg?v=1762199434",
+            "width": 1110,
+            "height": 1272,
+            "size": 339873,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.492794825101677,
+            "blurScore": 430,
+            "aspectRatio": 0.87,
+            "imageHash": "7ae7415cefd3420642aba50c06e5544a",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "decaf-paris",
+      "slug": "decaf-paris",
+      "sku": "decaf-paris",
+      "title": "Decaf Paris",
+      "description": "Decaf Paris",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/decaf-paris/main.webp",
+        "/images/products/decaf-paris/gallery-1.webp",
+        "/images/products/decaf-paris/gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Loose / 3 oz. Tin",
+            "Loose / 1 lb. Bag",
+            "Loose / Sample"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "decaf-paris-v1",
+          "sku": "44573",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 12.1,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/2022_Cup_Shots_Decaf_Paris.jpg?v=1762199437",
+            "width": 1110,
+            "height": 1272,
+            "size": 310324,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47979433186380543,
+            "blurScore": 290,
+            "aspectRatio": 0.87,
+            "imageHash": "dcfd99dd86b06d8f69a1852a59a2ba25",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-paris-v2",
+          "sku": "41979",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 24.75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/2022_Cup_Shots_Decaf_Paris.jpg?v=1762199437",
+            "width": 1110,
+            "height": 1272,
+            "size": 310324,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47979433186380543,
+            "blurScore": 290,
+            "aspectRatio": 0.87,
+            "imageHash": "dcfd99dd86b06d8f69a1852a59a2ba25",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-paris-v3",
+          "sku": "49008-204",
+          "title": "Loose / Sample",
+          "options": {
+            "Variant": "Loose / Sample"
+          },
+          "price": 4,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/products/2022_Cup_Shots_Decaf_Paris.jpg?v=1762199437",
+            "width": 1110,
+            "height": 1272,
+            "size": 310324,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.47979433186380543,
+            "blurScore": 290,
+            "aspectRatio": 0.87,
+            "imageHash": "dcfd99dd86b06d8f69a1852a59a2ba25",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "decaf-ceylon-decaf-orange-pekoe",
+      "slug": "decaf-ceylon-decaf-orange-pekoe",
+      "sku": "decaf-ceylon-decaf-orange-pekoe",
+      "title": "Decaf Ceylon (Decaf Orange Pekoe)",
+      "description": "Decaf Ceylon (Decaf Orange Pekoe)",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/decaf-ceylon-decaf-orange-pekoe/main.webp",
+        "/images/products/decaf-ceylon-decaf-orange-pekoe/gallery-1.webp",
+        "/images/products/decaf-ceylon-decaf-orange-pekoe/gallery-2.webp",
+        "/images/products/decaf-ceylon-decaf-orange-pekoe/gallery-3.webp",
+        "/images/products/decaf-ceylon-decaf-orange-pekoe/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.harney.com/collections/all",
+        "Source Type": "shopify",
+        "Image Width": "1110",
+        "Image Height": "1272"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Sachets / Bag of 50 Sachets",
+            "Sachets / Box of 20 Individually Wrapped Sachets",
+            "Teabags / Box of 50 Wrapped Teabags",
+            "Teabags / Box of 20 Premium Teabags",
+            "Loose / 1 lb. Bag",
+            "Loose / 8 oz. Tin",
+            "Loose / 3 oz. Tin"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v1",
+          "sku": "50524",
+          "title": "Sachets / Bag of 50 Sachets",
+          "options": {
+            "Variant": "Sachets / Bag of 50 Sachets"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v2",
+          "sku": "35551",
+          "title": "Sachets / Box of 20 Individually Wrapped Sachets",
+          "options": {
+            "Variant": "Sachets / Box of 20 Individually Wrapped Sachets"
+          },
+          "price": 13,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v3",
+          "sku": "10113",
+          "title": "Teabags / Box of 50 Wrapped Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 50 Wrapped Teabags"
+          },
+          "price": 12.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v4",
+          "sku": "30050",
+          "title": "Teabags / Box of 20 Premium Teabags",
+          "options": {
+            "Variant": "Teabags / Box of 20 Premium Teabags"
+          },
+          "price": 9,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v5",
+          "sku": "41617",
+          "title": "Loose / 1 lb. Bag",
+          "options": {
+            "Variant": "Loose / 1 lb. Bag"
+          },
+          "price": 35.2,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v6",
+          "sku": "48014",
+          "title": "Loose / 8 oz. Tin",
+          "options": {
+            "Variant": "Loose / 8 oz. Tin"
+          },
+          "price": 21,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        },
+        {
+          "id": "decaf-ceylon-decaf-orange-pekoe-v7",
+          "sku": "44211",
+          "title": "Loose / 3 oz. Tin",
+          "options": {
+            "Variant": "Loose / 3 oz. Tin"
+          },
+          "price": 12.1,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1234/1342/files/2024_Cup_Shots_Decaffeinated_Ceylon.jpg?v=1762199445",
+            "width": 1110,
+            "height": 1272,
+            "size": 336538,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49369800736774216,
+            "blurScore": 423,
+            "aspectRatio": 0.87,
+            "imageHash": "9c07adeafe6e9679ed785c29537f2a04",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.harney.com/collections/all",
+        "capturedAt": "2026-07-18T18:05:53.035Z",
+        "status": "temporary-source"
+      }
+    }
+  ]
+}

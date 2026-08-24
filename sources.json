@@ -1,0 +1,35 @@
+{
+  "category": "coffee-tea",
+  "keywords": [
+    "coffee-maker",
+    "french-press",
+    "tea-infuser",
+    "coffee-grinder",
+    "mug",
+    "espresso",
+    "pour-over",
+    "kettle"
+  ],
+  "discoveredAt": "2026-07-19T02:10:00Z",
+  "count": 2,
+  "sources": [
+    {
+      "id": "src-1",
+      "url": "https://www.harney.com/collections/all",
+      "keyword": "tea",
+      "score": 50,
+      "type": "shopify",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-2",
+      "url": "https://www.fellowproducts.com/collections/all",
+      "keyword": "coffee",
+      "score": 50,
+      "type": "shopify",
+      "robotsAllowed": true
+    }
+  ],
+  "policy": "no-auth-required (LESSONS_LEARNED.md: 免授权直抓，可抓即上)"
+}
+

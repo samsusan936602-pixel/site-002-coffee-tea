@@ -1,0 +1,24 @@
+# Dependencies
+**/node_modules/
+
+# Next.js and deployment output
+**/.next*/
+**/.vercel/
+nextjs/output/
+
+# Local tooling and generated metadata
+.superpowers/
+**/.playwright-cli/
+*.tsbuildinfo
+
+# Logs
+*.log
+*.err.log
+
+# Local environment files
+.env*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
