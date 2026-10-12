@@ -78,7 +78,7 @@ export function CartDrawer() {
                     <span className="font-display text-2xl text-[var(--color-text-primary)]">{formatUSD(total)}</span>
                   </div>
                   <p className="text-xs text-[var(--color-text-secondary)]">Shipping and taxes calculated at checkout</p>
-                  <Link href="/checkout" onClick={() => setCart(false)} className="btn-brand bg-[var(--color-brand-cta)] text-white hover:opacity-90 w-full px-8 py-4 rounded-sm text-sm uppercase tracking-wider glow-cta text-center block">Checkout</Link>
+                  <a href="/checkout" onClick={() => setCart(false)} className="btn-brand bg-[var(--color-brand-cta)] text-white hover:opacity-90 w-full px-8 py-4 rounded-sm text-sm uppercase tracking-wider glow-cta text-center block">Checkout</a>
                   <button onClick={() => setCart(false)} className="w-full text-xs text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] uppercase tracking-wider transition-colors">Continue Shopping</button>
                 </div>
               )}

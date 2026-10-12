@@ -1,0 +1,8 @@
+[Unit]
+Description=Reconcile VELORA payments
+[Timer]
+OnBootSec=30
+OnUnitInactiveSec=30
+Unit=velora-payment-worker.service
+[Install]
+WantedBy=timers.target

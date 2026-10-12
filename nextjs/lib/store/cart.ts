@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
 
 export interface CartItem {
   productId: string;
@@ -17,7 +18,7 @@ interface CartState {
   clear: () => void;
 }
 
-export const useCartStore = create<CartState>((set) => ({
+export const useCartStore = create<CartState>()(persist((set) => ({
   items: [],
   add: (item) => set((s) => {
     const existing = s.items.find((i) => i.productId === item.productId && i.variant === item.variant);
@@ -32,7 +33,7 @@ export const useCartStore = create<CartState>((set) => ({
       : s.items.map((i) => i.productId === productId && i.variant === variant ? { ...i, qty } : i),
   })),
   clear: () => set({ items: [] }),
-}));
+}), { name: 'velora-cart', skipHydration: true }));
 
 export const useCart = useCartStore;
 

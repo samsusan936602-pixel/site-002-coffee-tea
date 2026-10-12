@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           <h2 className="text-lg font-semibold mb-2" style={{ color: 'var(--ink)' }}>3. Information Sharing</h2>
           <p>We do not sell your personal information. We share your information only with:</p>
           <ul className="list-disc pl-5 mt-2 space-y-1">
-            <li>Payment processors (Stripe, PayPal) to complete transactions</li>
+            <li>Secure payment service providers to complete transactions</li>
             <li>Shipping carriers (USPS, UPS, FedEx) to deliver your orders</li>
             <li>Analytics providers to understand website usage (anonymized data)</li>
             <li>Law enforcement when required by law or to protect our rights</li>

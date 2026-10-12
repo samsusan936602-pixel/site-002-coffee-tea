@@ -22,3 +22,8 @@ nextjs/output/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local deployment credentials retained after cleanup
+LOCAL-DEPLOYMENT/
+*.pem
+*.key

@@ -21,7 +21,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.preventDefault(); e.stopPropagation();
-    add({ productId: product.id, title: product.title, price: product.price, image: product.images[0] || "", qty: 1, variant: firstVariant?.title || "Default" });
+    add({ productId: product.id, title: product.title, price: firstVariant?.price ?? product.price, image: product.images[0] || "", qty: 1, variant: firstVariant?.title || "Default" });
     showToast(`Added ${product.title} to cart`);
     setCart(true);
   };

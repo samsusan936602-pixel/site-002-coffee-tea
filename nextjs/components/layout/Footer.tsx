@@ -22,7 +22,7 @@ const shopLinks = [
 const supportLinks = [
   { label: "Contact Us", href: "/about" },
   { label: "Shipping Policy", href: "/terms" },
-  { label: "Returns", href: "/returns" },
+  { label: "Returns", href: "/refund" },
   { label: "FAQ", href: "/about" },
 ];
 const legalLinks = [
@@ -37,8 +37,6 @@ const paymentMethods = [
   { label: "Mastercard", value: "mastercard", Icon: FaCcMastercard, color: "#EB001B" },
   { label: "American Express", value: "amex", Icon: FaCcAmex, color: "#2E77BC" },
   { label: "Discover", value: "discover", Icon: FaCcDiscover, color: "#F76B1C" },
-  { label: "PayPal", value: "paypal", Icon: FaPaypal, color: "#003087" },
-  { label: "Apple Pay", value: "apple-pay", Icon: FaApplePay, color: "#111111" },
 ];
 
 export function Footer() {

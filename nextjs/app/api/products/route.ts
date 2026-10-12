@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { products } from '@/lib/data/products';
+import { allProducts as products } from '@/lib/data/products';
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);

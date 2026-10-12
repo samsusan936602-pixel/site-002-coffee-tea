@@ -5,7 +5,7 @@ import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import { Reveal } from '@/components/Reveal';
 import { useCartStore } from '@/lib/store/cart';
-import { products, type Product } from '@/lib/data/products';
+import { allProducts as products, type Product } from '@/lib/data/products';
 import { formatUSD } from '@/lib/format';
 
 const FONTS = {

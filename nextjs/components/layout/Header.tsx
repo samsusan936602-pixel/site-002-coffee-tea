@@ -17,6 +17,7 @@ export function Header() {
   const setCart = useUI((s) => s.setCart);
 
   useEffect(() => {
+    void useCart.persist.rehydrate();
     const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);

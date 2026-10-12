@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+const base=process.env.PAYMENT_TEST_BASE||'https://velorahuble.com';
+const headers={'Content-Type':'application/json',Origin:base};
+const addr={firstName:'Test',lastName:'Order',address:'1 Test Street',city:'Boston',state:'MA',zip:'02108',country:'US'};
+const r=await fetch(base+'/api/payments/checkout',{method:'POST',headers,body:JSON.stringify({items:[{productId:'paris',variant:'Tin of 20 Sachets',qty:1}],method:'standard',email:'checkout-test@example.com',billing:addr,shipping:addr})});
+assert.equal(r.status,200);const o=await r.json();
+const invalid=await fetch(base+'/api/payments/charge',{method:'POST',headers,body:JSON.stringify({id:o.id,token:o.token,opaqueData:{dataDescriptor:'invalid',dataValue:'invalid'}})});
+assert.equal(invalid.status,400,'Invalid tokens must fail before charging, not enter verification pending');
+const status=await fetch(base+'/api/payments/status',{method:'POST',headers,body:JSON.stringify({id:o.id,token:o.token})});
+assert.equal((await status.json()).status,'ready');
+console.log('Invalid-token validation passed. No card data or financial request submitted.');

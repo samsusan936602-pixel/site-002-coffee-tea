@@ -1,0 +1,14 @@
+[Unit]
+Description=VELORA payment reconciliation and notifications
+After=network-online.target
+[Service]
+Type=oneshot
+User=velora
+Group=velora
+WorkingDirectory=/opt/velora-hub/releases/20260909-payment-review
+EnvironmentFile=/etc/velora-hub.env
+ExecStart=/usr/bin/node scripts/payment-worker.mjs
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+TimeoutStartSec=240
